@@ -1,0 +1,78 @@
+body{
+    background:#101214;
+    color:#D1D2D3;
+    font-size:20pt;
+    font-weight:400;
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:0;
+}
+
+#main{
+    background:#1A1C1F;
+    border-radius:1em;
+    padding:0.5em 1.5em 2em 1.5em;
+    width:80vw;
+    max-width:1000px;
+    font-family:"Roboto Condensed", sans-serif;
+    font-optical-sizing:auto;
+}
+
+#main h1{
+    margin-top:0.3em;
+    margin-bottom:1em;
+    text-align:center;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:1em;
+}
+
+.input-group label{
+    font-size:0.8em;
+    margin-bottom:0.3em;
+    color:#9fa3a8;
+}
+
+.input-group input{
+    background:#101214;
+    border:1px solid #2b2f34;
+    border-radius:0.4em;
+    padding:0.4em 0.5em;
+    color:#D1D2D3;
+    font-size:0.8em;
+    outline:none;
+    transition:border 0.15s, box-shadow 0.15s;
+}
+
+.input-group input:focus{
+    border:1px solid #4c8dff;
+    box-shadow:0 0 0 2px rgba(76,141,255,0.25);
+}
+
+button{
+    width:100%;
+    margin-top:0.8em;
+    padding:0.45em;
+    font-size:0.8em;
+    border-radius:0.5em;
+    border:none;
+    background:#4c8dff;
+    color:white;
+    cursor:pointer;
+    transition:background 0.15s, transform 0.05s;
+}
+
+button:hover{
+    background:#3c79e6;
+}
+
+button:active{
+    transform:scale(0.98);
+}

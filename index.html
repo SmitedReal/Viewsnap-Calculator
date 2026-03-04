@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Viewsnap calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="main">
+    <h1>Viewsnap Calculator</h1>
+
+    <div class="input-group">
+        <label for="current">Current Angle</label>
+        <input type="number" id="current" step="any">
+    </div>
+
+    <div class="input-group">
+        <label for="desired">Desired Angle</label>
+        <input type="number" id="desired" step="any">
+    </div>
+
+    <button id="calculate">Calculate</button>
+
+    <div id="result" style="margin-top:1em; font-weight:bold; text-align:center;"></div>
+</div>
+
+<script>
+    const desiredInput = document.getElementById('desired');
+    const currentInput = document.getElementById('current');
+    const calculateBtn = document.getElementById('calculate');
+    const sensitivity = document.getElementById('result');
+
+    calculateBtn.addEventListener('click', () => {
+        const desired = parseFloat(desiredInput.value);
+        const current = parseFloat(currentInput.value);
+
+        if (isNaN(desired) || isNaN(current)) {
+            sensitivity.textContent = "Please enter valid numbers!";
+            return;
+        }
+
+        const sensitivityValue = Math.abs((current - desired) / 0.022);
+        sensitivity.textContent = `Sensitivity: ${sensitivityValue.toFixed(10)}`;
+    });
+</script>
+</body>
+</html>
